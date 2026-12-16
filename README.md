@@ -53,11 +53,7 @@ The project demonstrates how controlled security simulations can help organizati
 This repository intentionally contains only the final project report.
 
 ```text
-meridian-outfitters-red-team/
-│
-├── README.md
-├── Meridian-Final-Report.pdf
-└── Meridian-Final-Report.docx
+Social-Engineering-Project
 ```
 
 The report documents the engagement methodology, implementation, analysis, findings, evidence, and recommendations.
